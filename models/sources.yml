@@ -1,0 +1,12 @@
+version: 2
+
+sources:
+  - name: raw
+    database: retail_db
+    schema: RAW
+
+    tables:
+      - name: customers
+      - name: orders
+      - name: products
+      - name: payments

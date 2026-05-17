@@ -1,0 +1,11 @@
+version: 2
+
+models:
+
+  - name: fact_sales_incremental
+
+    columns:
+      - name: order_id
+        tests:
+          - unique
+          - not_null
